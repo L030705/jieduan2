@@ -1,0 +1,27 @@
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 数据集 (非常重要，绝对不能传大数据文件)
+data/
+datasets/*.csv
+*.csv
+*.txt
+*.npy
+*.npz
+
+# 模型权重与日志
+checkpoints/
+*.pth
+*.pt
+wandb/
+logs/
+runs/
+
+# 虚拟环境与 IDE 配置
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
