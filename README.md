@@ -1,23 +1,14 @@
-# 🚀 工业非平稳多变量时序预测：统一实验基座 (Phase 0)
+# 阶段1：负迁移验证实验 (Phase 1: Negative Transfer Validation)
 
-本项目旨在为多变量时间序列预测 (Multivariate Time Series Forecasting) 建立一个绝对公平、高度受控的基准测试框架（Baseline Framework）。
+## 项目摘要
+本项目是多变量时间序列预测的病理学诊断框架。核心目标是验证“负迁移 (Negative Transfer)”现象：在工业时间序列（如油温 OT）预测中，强制的全局特征融合（如 iTransformer）不仅无法提供协同增益，反而会引发严重的特征投毒，导致其性能劣于纯净的单变量基线（Self-only）。
 
-与传统的庞大集成库不同，本框架通过物理锁死超参数（`seq_len`, `pred_len`, `batch_size` 等），严格对齐数据集切分，并内嵌深度多维评估脚本（Overall, Horizon-wise, Variable-wise, Peak-period），旨在精准解剖和量化不同网络架构在面对**非平稳极端工况**时的真实表现与退化机制。
+## 核心分析脚本 (OT-Only 靶标对齐)
+- `evaluate.py`: 宏观全景评估。
+- `condition_analysis.py`: 细粒度工况切片。
+- `horizon_analysis.py`: 预测步长时间衰减效应分析。
+- `lovo_analysis.py`: 基于 LOVO 的协变量级物理归因。
+- `find_failure_cases.py`: 极端负迁移样本挖掘。
 
-## 🛠️ 项目结构
-
-```text
-├── configs/
-│   └── basic_config.py       # 全局统一配置与超参数控制中心
-├── datasets/
-│   └── etth1_dataset.py      # 标准化 DataLoader (严格 7:1:2 切分，Normalization 仅 fit Train)
-├── models/
-│   ├── dlinear.py            # 纯线性独立通道基线
-│   ├── patchtst.py           # 深度独立通道基线 (CI + Patching)
-│   ├── itransformer.py       # 全局变量交互基线 (Attention)
-│   ├── agcrn.py              # 动态图卷积基线 (自适应图 + RNN)
-│   └── mtgnn.py              # 图学习基线 (自适应图 + TCN)
-├── scripts/
-│   ├── train.py              # 标准化训练与早停脚本
-│   └── evaluate.py           # 🏆 全维度深度评估与可视化脚本
-└── README.md
+## 快速复现
+包含基础数据集 ETTh1。直接运行 `scripts/` 下的脚本即可生成完整图表。

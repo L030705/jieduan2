@@ -5,6 +5,7 @@ os.environ["HTTPS_PROXY"] = "http://127.0.0.1:7897"
 import sys
 import numpy as np
 import time
+import random  # <--- 新增：原代码里没引入 random
 import torch
 import torch.nn as nn
 from torch import optim
@@ -12,11 +13,28 @@ from torch.utils.data import DataLoader
 import wandb
 import importlib
 
+# ==================== 【终极防弹补丁：上帝之锚】 ====================
+def set_seed(seed=42):
+    """彻底锁死所有的随机性，保证实验100%可复现"""
+    random.seed(seed)
+    os.environ['PYTHONHASHSEED'] = str(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed) # 针对多GPU
+    # 强制 cuDNN 使用确定性算法
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
+
+# 死死焊在这里：在任何模型和数据被加载之前，第一步先锁死宇宙规律！
+set_seed(42)
+# =================================================================
+
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from configs.basic_config import get_exp_config
 # 在这里一键指定你要跑什么模型！
 # 它会自动去拿 DLinearConfig 里面的所有参数
-Config = get_exp_config('mtgnn')
+Config = get_exp_config('iTransformer_1d')
 from datasets.etth1_dataset import Dataset_ETT_hour
 from utils.early_stopping import EarlyStopping
 
@@ -46,8 +64,23 @@ def train():
     print(f"🚀 开始训练流水线 (模型: {Config.model_name})...")
 
     # 数据加载
-    train_set = Dataset_ETT_hour(root_path=Config.root_path, flag='train', size=[Config.seq_len, Config.label_len, Config.pred_len], data_path=Config.data_path)
-    val_set = Dataset_ETT_hour(root_path=Config.root_path, flag='val', size=[Config.seq_len, Config.label_len, Config.pred_len], data_path=Config.data_path)
+    train_set = Dataset_ETT_hour(
+        root_path=Config.root_path, 
+        flag='train', 
+        size=[Config.seq_len, Config.label_len, Config.pred_len], 
+        data_path=Config.data_path,
+        features=Config.features,  # <--- 加上这一行，获取单/多变量指令
+        target='OT'                # <--- 锁死目标变量为 OT
+    )
+    
+    val_set = Dataset_ETT_hour(
+        root_path=Config.root_path, 
+        flag='val', 
+        size=[Config.seq_len, Config.label_len, Config.pred_len], 
+        data_path=Config.data_path,
+        features=Config.features,  # <--- 加上这一行
+        target='OT'                # <--- 锁死目标变量为 OT
+    )
     
     train_loader = DataLoader(train_set, batch_size=Config.batch_size, shuffle=True, drop_last=True)
     val_loader = DataLoader(val_set, batch_size=Config.batch_size, shuffle=False, drop_last=True)
@@ -70,7 +103,12 @@ def train():
             batch_y = batch_y.float().to(Config.device)
 
             outputs = model(batch_x)
-            loss = criterion(outputs, batch_y)
+            
+            # ✅ 终极物理隔离切片：永远只取最后一列（OT）算 Loss！
+            pred = outputs[:, :, -1:] 
+            true = batch_y[:, :, -1:]
+            
+            loss = criterion(pred, true) # 现在，模型 100% 只为 OT 负责！
             train_loss.append(loss.item())
             
             loss.backward()
@@ -85,8 +123,14 @@ def train():
             for i, (batch_x, batch_y) in enumerate(val_loader):
                 batch_x = batch_x.float().to(Config.device)
                 batch_y = batch_y.float().to(Config.device)
+                
                 outputs = model(batch_x)
-                loss = criterion(outputs, batch_y)
+                
+                # ✅ 验证集也必须严格对齐！
+                pred = outputs[:, :, -1:] 
+                true = batch_y[:, :, -1:]
+                
+                loss = criterion(pred, true)
                 val_loss.append(loss.item())
 
         avg_train_loss = np.average(train_loss)

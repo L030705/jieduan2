@@ -1,27 +1,21 @@
-# Python 编译缓存
+# 1. 忽略缓存与刚才误触产生的测试垃圾
 __pycache__/
 *.py[cod]
-*$py.class
-
-# 数据集 (非常重要，绝对不能传大数据文件)
-data/
-datasets/*.csv
-*.csv
-*.txt
-*.npy
-*.npz
-
-# 模型权重与日志
-checkpoints/
-*.pth
-*.pt
-wandb/
-logs/
-runs/
-
-# 虚拟环境与 IDE 配置
-venv/
-env/
-.idea/
+.coverage
+htmlcov/
+.pytest_cache/
 .vscode/
-.DS_Store
+.idea/
+
+# 2. 🚫 拦截实验输出与模型权重
+checkpoints/
+analysis_results/
+failure_cases/
+wandb/
+*.pth
+*.png
+*.jpg
+
+# 3. 📊 数据集精准放行规则 (只放行这一个小文件，其余全部拦截)
+*.csv
+!data/ETTh1.csv
