@@ -19,3 +19,12 @@ wandb/
 # 3. 📊 数据集精准放行规则 (只放行这一个小文件，其余全部拦截)
 *.csv
 !data/ETTh1.csv
+
+# 留在本地但不上传 GitHub 的历史文件
+models/dlinear.py
+models/mtgnn.py
+models/patchtst.py
+models/persistence.py
+datasets/electricity_dataset.py
+scripts/test.py
+trainers/
