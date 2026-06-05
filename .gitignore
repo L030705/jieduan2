@@ -28,3 +28,5 @@ models/persistence.py
 datasets/electricity_dataset.py
 scripts/test.py
 trainers/
+utils/scaler.py
+utils/visualization.py
