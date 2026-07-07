@@ -1,0 +1,43 @@
+{
+  "os":  "Windows-10-10.0.26100-SP0",
+  "python":  "3.7.8",
+  "startedAt":  "2026-06-04T07:29:38.521226Z",
+  "program":  "d:/Electricity_Load_Project/scripts/train.py",
+  "codePath":  "scripts\\train.py",
+  "git":  {
+    "remote":  "https://github.com/L030705/time-series-baselines.git",
+    "commit":  "76741915ada328b7f64092696ffd7e47eec6dcc3"
+  },
+  "email":  "2879193787@qq.com",
+  "root":  "D:\\Electricity_Load_Project",
+  "host":  "LI",
+  "username":  "李江鹏1",
+  "executable":  "D:\\Python\\python.exe",
+  "codePathLocal":  "scripts\\train.py",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce MX450",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "294972813312",
+      "used":  "179178389504"
+    }
+  },
+  "memory":  {
+    "total":  "16487870464"
+  },
+  "cpu":  {
+    "count":  8,
+    "countLogical":  16
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce MX450",
+      "memoryTotal":  "2147483648",
+      "cudaCores":  896,
+      "architecture":  "Turing"
+    }
+  ],
+  "cudaVersion":  "12.0"
+}

@@ -113,6 +113,18 @@ class iTransformer_1D_Config(iTransformerConfig):
     # 告诉 Dataset 只取一列数据
     features = 'S'  # S 代表 Single (Univariate)
 
+class iTransformerAttentionConfig(iTransformerConfig):
+    """专门用于提取 Attention Map 的 iTransformer 侦察机配置"""
+    model_name = 'itransformer_attention'  # 必须与 models/itransformer_attention.py 的文件名完美对应
+
+class iTransformerGateConfig(iTransformerConfig):
+    """专门用于 Stage 3 验证的极简静态全局门控模型配置"""
+    model_name = 'itransformer_gate'  # 必须与 models/itransformer_gate.py 的文件名完美对应
+
+class iTransformerDynamicConfig(iTransformerConfig):
+    """Stage 4: 动态门控模型"""
+    model_name = 'itransformer_dynamic'  # 必须与上面的文件名一致
+
 
 def get_exp_config(name):
     configs = {
@@ -123,6 +135,9 @@ def get_exp_config(name):
         'agcrn': AGCRNConfig,
         'mtgnn': MTGNNConfig,
         'self_only': StrictSelfOnlyConfig,
-        'itransformer_1d': iTransformer_1D_Config
+        'itransformer_1d': iTransformer_1D_Config,
+        'itransformer_attention': iTransformerAttentionConfig, 
+        'itransformer_gate': iTransformerGateConfig,  # <--- 新增这一行！
+        'itransformer_dynamic': iTransformerDynamicConfig
     }
     return configs[name.lower()]

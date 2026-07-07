@@ -34,7 +34,7 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from configs.basic_config import get_exp_config
 # 在这里一键指定你要跑什么模型！
 # 它会自动去拿 DLinearConfig 里面的所有参数
-Config = get_exp_config('iTransformer_1d')
+Config = get_exp_config('itransformer_dynamic')
 from datasets.etth1_dataset import Dataset_ETT_hour
 from utils.early_stopping import EarlyStopping
 

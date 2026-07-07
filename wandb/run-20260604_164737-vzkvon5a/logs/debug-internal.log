@@ -1,0 +1,22 @@
+{"time":"2026-06-04T16:47:37.6249212+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-06-04T16:47:37.625473+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260604_164737-vzkvon5a\\logs\\debug-core.log"}
+{"time":"2026-06-04T16:47:38.7495651+08:00","level":"INFO","msg":"created new stream","id":"vzkvon5a"}
+{"time":"2026-06-04T16:47:38.7501025+08:00","level":"INFO","msg":"handler: started","stream_id":"vzkvon5a"}
+{"time":"2026-06-04T16:47:38.7501025+08:00","level":"INFO","msg":"stream: started","id":"vzkvon5a"}
+{"time":"2026-06-04T16:47:38.7501025+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"vzkvon5a"}
+{"time":"2026-06-04T16:47:38.7501025+08:00","level":"INFO","msg":"sender: started","stream_id":"vzkvon5a"}
+{"time":"2026-06-04T16:47:40.0800628+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-06-04T16:47:56.5134262+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vzkvon5a/file_stream\": EOF"}
+{"time":"2026-06-04T16:47:59.2400651+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vzkvon5a/file_stream\": EOF"}
+{"time":"2026-06-04T16:48:04.0783992+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vzkvon5a/file_stream\": EOF"}
+{"time":"2026-06-04T16:48:13.0136203+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vzkvon5a/file_stream\": EOF"}
+{"time":"2026-06-04T16:48:18.7325425+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-06-04T16:48:18.7330536+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-06-04T16:48:19.7441517+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading console logs","runtime_seconds":23.866273},{"desc":"uploading artifact run-vzkvon5a-TopFailureCasesGallery","runtime_seconds":2.2634221,"subtasks":[{"desc":"media/images/9f857196299fca6c7433/Rank3_idx2.png","runtime_seconds":0.6774403,"progress":"96.0KB/198.4KB"},{"desc":"media/images/5f1f26d2fa5f7835e046/Rank1_idx643.png","runtime_seconds":0.6774403,"progress":"144.0KB/191.6KB"},{"desc":"media/images/f5db1541c598759c0616/Rank1_idx99.png","runtime_seconds":0.6774403,"progress":"195.6KB/195.6KB"},{"desc":"media/images/1e98cfdb064e38db9a78/Rank4_idx88.png","runtime_seconds":0.6774403,"progress":"204.2KB/204.2KB"},{"desc":"media/images/57a63e18c8e24e5719d0/Rank2_idx64.png","runtime_seconds":0.6774403,"progress":"144.0KB/199.5KB"},{"desc":"media/images/95b01ffa19b30cccdf09/Rank5_idx73.png","runtime_seconds":0.6774403,"progress":"32.0KB/199.5KB"},{"desc":"media/images/c71794d99dd6b066f32e/Rank5_idx644.png","runtime_seconds":0.6774403,"progress":"112.0KB/193.0KB"},{"desc":"media/images/1a4d1a68a901bb5e49c3/Rank2_idx641.png","runtime_seconds":0.6763163,"progress":"48.0KB/193.7KB"},{"desc":"media/images/e097e2125202478488ef/Rank3_idx2.png","runtime_seconds":0.6763163,"progress":"96.0KB/208.5KB"},{"desc":"media/images/11197d4166d33a58690a/Rank4_idx642.png","runtime_seconds":0.6763163,"progress":"64.0KB/191.5KB"}]},{"desc":"uploading wandb-summary.json","runtime_seconds":0.3019172,"progress":"763B/763B"}],"total_operations":3}}
+{"time":"2026-06-04T16:48:23.2655084+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-04T16:48:33.5918444+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vzkvon5a/file_stream\": EOF"}
+{"time":"2026-06-04T16:48:38.1971229+08:00","level":"INFO","msg":"stream: closing","id":"vzkvon5a"}
+{"time":"2026-06-04T16:48:38.1971229+08:00","level":"INFO","msg":"handler: closed","stream_id":"vzkvon5a"}
+{"time":"2026-06-04T16:48:38.1971229+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"vzkvon5a"}
+{"time":"2026-06-04T16:48:38.1971229+08:00","level":"INFO","msg":"sender: closed","stream_id":"vzkvon5a"}
+{"time":"2026-06-04T16:48:38.1971229+08:00","level":"INFO","msg":"stream: closed","id":"vzkvon5a"}

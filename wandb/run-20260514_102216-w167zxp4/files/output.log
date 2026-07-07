@@ -1,0 +1,7 @@
+🚀 开始训练流水线 (模型: DLinear)...
+Traceback (most recent call last):
+  File "d:/Electricity_Load_Project/scripts/train.py", line 112, in <module>
+    train()
+  File "d:/Electricity_Load_Project/scripts/train.py", line 48, in train
+    train_set = Dataset_ETT_hour(root_path=Config.root_path, flag='train', size=[Config.seq_len, Config.label_len, Config.pred_len], data_path=Config.data_path)
+AttributeError: type object 'DLinearConfig' has no attribute 'label_len'

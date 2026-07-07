@@ -1,0 +1,17 @@
+{"time":"2026-06-04T15:29:38.5246199+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-06-04T15:29:38.5246199+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260604_152938-5dios2fa\\logs\\debug-core.log"}
+{"time":"2026-06-04T15:29:41.0344691+08:00","level":"INFO","msg":"created new stream","id":"5dios2fa"}
+{"time":"2026-06-04T15:29:41.0344691+08:00","level":"INFO","msg":"stream: started","id":"5dios2fa"}
+{"time":"2026-06-04T15:29:41.0350762+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"5dios2fa"}
+{"time":"2026-06-04T15:29:41.0350762+08:00","level":"INFO","msg":"sender: started","stream_id":"5dios2fa"}
+{"time":"2026-06-04T15:29:41.0350762+08:00","level":"INFO","msg":"handler: started","stream_id":"5dios2fa"}
+{"time":"2026-06-04T15:29:42.9700487+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-06-04T15:29:51.0382153+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-06-04T15:29:51.0387792+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-06-04T15:29:52.0472567+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.4483642},{"desc":"uploading config.yaml","runtime_seconds":0.108265,"progress":"802B/802B"},{"desc":"uploading output.log","runtime_seconds":0.108265,"progress":"1.8KB/1.8KB"}],"total_operations":3}}
+{"time":"2026-06-04T15:29:52.922259+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-04T15:29:55.0488767+08:00","level":"INFO","msg":"stream: closing","id":"5dios2fa"}
+{"time":"2026-06-04T15:29:55.0488767+08:00","level":"INFO","msg":"handler: closed","stream_id":"5dios2fa"}
+{"time":"2026-06-04T15:29:55.0488767+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"5dios2fa"}
+{"time":"2026-06-04T15:29:55.0488767+08:00","level":"INFO","msg":"sender: closed","stream_id":"5dios2fa"}
+{"time":"2026-06-04T15:29:55.0488767+08:00","level":"INFO","msg":"stream: closed","id":"5dios2fa"}

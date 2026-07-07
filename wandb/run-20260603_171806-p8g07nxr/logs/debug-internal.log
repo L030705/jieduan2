@@ -1,0 +1,18 @@
+{"time":"2026-06-03T17:18:06.3560513+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-06-03T17:18:06.3560513+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260603_171806-p8g07nxr\\logs\\debug-core.log"}
+{"time":"2026-06-03T17:18:07.4771637+08:00","level":"INFO","msg":"created new stream","id":"p8g07nxr"}
+{"time":"2026-06-03T17:18:07.4771637+08:00","level":"INFO","msg":"stream: started","id":"p8g07nxr"}
+{"time":"2026-06-03T17:18:07.4771637+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"p8g07nxr"}
+{"time":"2026-06-03T17:18:07.4771637+08:00","level":"INFO","msg":"handler: started","stream_id":"p8g07nxr"}
+{"time":"2026-06-03T17:18:07.4771637+08:00","level":"INFO","msg":"sender: started","stream_id":"p8g07nxr"}
+{"time":"2026-06-03T17:18:08.7419367+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-06-03T17:18:48.0705534+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-06-03T17:18:48.071057+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-06-03T17:18:49.0859914+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading artifact run-p8g07nxr-TopFailureCasesGallery","runtime_seconds":7.2161503,"subtasks":[{"desc":"media/images/ac9fca41ca12063e1866/Rank3_idx1.png","runtime_seconds":5.5990048,"progress":"192.0KB/201.9KB"},{"desc":"media/images/517cbdb7b314d06f3eef/Rank5_idx1437.png","runtime_seconds":5.5990048,"progress":"192.0KB/192.2KB"},{"desc":"media/images/96deed2ae609e5bf4a3e/Rank2_idx0.png","runtime_seconds":5.5990048,"progress":"160.0KB/203.4KB"},{"desc":"media/images/b8059199beb6254b7057/Rank5_idx98.png","runtime_seconds":5.5990048,"progress":"206.6KB/206.6KB"},{"desc":"media/images/3212cd7fc049ac4f69ef/Rank4_idx3.png","runtime_seconds":5.5990048,"progress":"48.0KB/205.3KB"},{"desc":"media/images/4effbc686f1a2a25c108/Rank2_idx1426.png","runtime_seconds":5.5984739999999995,"progress":"112.0KB/193.4KB"},{"desc":"media/images/5e3efb21933f7c5f171d/Rank1_idx2.png","runtime_seconds":5.5984739999999995,"progress":"144.0KB/202.5KB"},{"desc":"media/images/e8589f4294ea3c8731de/Rank1_idx1418.png","runtime_seconds":5.5984739999999995,"progress":"96.0KB/187.0KB"},{"desc":"media/images/22610643f565a418b34e/Rank4_idx1417.png","runtime_seconds":5.5984739999999995,"progress":"160.0KB/196.4KB"},{"desc":"media/images/7ce475d44f8d186fee5c/Rank3_idx1432.png","runtime_seconds":5.5979408,"progress":"80.0KB/189.7KB"}]},{"desc":"updating run config","runtime_seconds":0.3293202}],"total_operations":2}}
+{"time":"2026-06-03T17:18:55.3740779+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/p8g07nxr/file_stream\": EOF"}
+{"time":"2026-06-03T17:18:57.1977136+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-03T17:19:01.1828747+08:00","level":"INFO","msg":"stream: closing","id":"p8g07nxr"}
+{"time":"2026-06-03T17:19:01.1828747+08:00","level":"INFO","msg":"handler: closed","stream_id":"p8g07nxr"}
+{"time":"2026-06-03T17:19:01.1828747+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"p8g07nxr"}
+{"time":"2026-06-03T17:19:01.1828747+08:00","level":"INFO","msg":"sender: closed","stream_id":"p8g07nxr"}
+{"time":"2026-06-03T17:19:01.1828747+08:00","level":"INFO","msg":"stream: closed","id":"p8g07nxr"}

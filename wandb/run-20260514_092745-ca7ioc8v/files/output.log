@@ -1,0 +1,10 @@
+Epoch: 1 | Train Loss: 0.6039 Vali Loss: 0.3923
+Epoch: 2 | Train Loss: 0.3820 Vali Loss: 0.3540
+Epoch: 3 | Train Loss: 0.3570 Vali Loss: 0.3409
+Epoch: 4 | Train Loss: 0.3451 Vali Loss: 0.3361
+Epoch: 5 | Train Loss: 0.3387 Vali Loss: 0.3322
+Epoch: 6 | Train Loss: 0.3347 Vali Loss: 0.3269
+Epoch: 7 | Train Loss: 0.3323 Vali Loss: 0.3265
+Epoch: 8 | Train Loss: 0.3306 Vali Loss: 0.3246
+Epoch: 9 | Train Loss: 0.3294 Vali Loss: 0.3237
+Epoch: 10 | Train Loss: 0.3283 Vali Loss: 0.3263

@@ -1,0 +1,32 @@
+2026-06-30 15:53:41,253 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Current SDK version is 0.18.7
+2026-06-30 15:53:41,253 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Configure stats pid to 29168
+2026-06-30 15:53:41,254 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Loading settings from C:\Users\李江鹏1\.config\wandb\settings
+2026-06-30 15:53:41,254 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Loading settings from D:\Electricity_Load_Project\wandb\settings
+2026-06-30 15:53:41,254 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'api_key': '***REDACTED***'}
+2026-06-30 15:53:41,254 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2026-06-30 15:53:41,254 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'scripts\\train.py', 'program_abspath': 'd:\\Electricity_Load_Project\\scripts\\train.py', 'program': 'd:/Electricity_Load_Project/scripts/train.py'}
+2026-06-30 15:53:41,254 INFO    MainThread:29168 [wandb_setup.py:_flush():79] Applying login settings: {}
+2026-06-30 15:53:41,255 INFO    MainThread:29168 [wandb_init.py:_log_setup():533] Logging user logs to D:\Electricity_Load_Project\wandb\run-20260630_155341-hv5byops\logs\debug.log
+2026-06-30 15:53:41,255 INFO    MainThread:29168 [wandb_init.py:_log_setup():534] Logging internal logs to D:\Electricity_Load_Project\wandb\run-20260630_155341-hv5byops\logs\debug-internal.log
+2026-06-30 15:53:41,255 INFO    MainThread:29168 [wandb_init.py:init():619] calling init triggers
+2026-06-30 15:53:41,255 INFO    MainThread:29168 [wandb_init.py:init():627] wandb.init called with sweep_config: {}
+config: {'model': 'itransformer_dynamic', 'learning_rate': 0.0001, 'epochs': 50, 'batch_size': 16, 'seq_len': 96, 'pred_len': 96, 'patience': 5}
+2026-06-30 15:53:41,255 INFO    MainThread:29168 [wandb_init.py:init():669] starting backend
+2026-06-30 15:53:41,255 INFO    MainThread:29168 [wandb_init.py:init():673] sending inform_init request
+2026-06-30 15:53:41,260 INFO    MainThread:29168 [backend.py:_multiprocessing_setup():106] multiprocessing start_methods=spawn, using: spawn
+2026-06-30 15:53:41,261 INFO    MainThread:29168 [wandb_init.py:init():686] backend started and connected
+2026-06-30 15:53:41,268 INFO    MainThread:29168 [wandb_init.py:init():781] updated telemetry
+2026-06-30 15:53:41,339 INFO    MainThread:29168 [wandb_init.py:init():814] communicating run to backend with 90.0 second timeout
+2026-06-30 15:53:43,464 INFO    MainThread:29168 [wandb_init.py:init():867] starting run threads in backend
+2026-06-30 15:53:44,595 INFO    MainThread:29168 [wandb_run.py:_console_start():2456] atexit reg
+2026-06-30 15:53:44,595 INFO    MainThread:29168 [wandb_run.py:_redirect():2305] redirect: wrap_raw
+2026-06-30 15:53:44,595 INFO    MainThread:29168 [wandb_run.py:_redirect():2370] Wrapping output streams.
+2026-06-30 15:53:44,595 INFO    MainThread:29168 [wandb_run.py:_redirect():2395] Redirects installed.
+2026-06-30 15:53:44,601 INFO    MainThread:29168 [wandb_init.py:init():911] run started, returning control to user process
+2026-06-30 15:55:18,630 INFO    MainThread:29168 [wandb_run.py:_finish():2155] finishing run jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/hv5byops
+2026-06-30 15:55:18,631 INFO    MainThread:29168 [wandb_run.py:_atexit_cleanup():2420] got exitcode: 0
+2026-06-30 15:55:18,631 INFO    MainThread:29168 [wandb_run.py:_restore():2402] restore
+2026-06-30 15:55:18,631 INFO    MainThread:29168 [wandb_run.py:_restore():2408] restore done
+2026-06-30 15:55:45,372 INFO    MainThread:29168 [wandb_run.py:_footer_history_summary_info():3960] rendering history
+2026-06-30 15:55:45,372 INFO    MainThread:29168 [wandb_run.py:_footer_history_summary_info():3992] rendering summary
+2026-06-30 15:55:45,379 INFO    MainThread:29168 [wandb_run.py:_footer_sync_info():3921] logging synced files

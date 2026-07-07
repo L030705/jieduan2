@@ -1,0 +1,20 @@
+{"time":"2026-05-15T09:38:15.2737259+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-15T09:38:15.2737259+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260515_093815-gjhhmehz\\logs\\debug-core.log"}
+{"time":"2026-05-15T09:38:15.9924807+08:00","level":"INFO","msg":"created new stream","id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:15.9924807+08:00","level":"INFO","msg":"stream: started","id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:15.9924807+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:15.9924807+08:00","level":"INFO","msg":"sender: started","stream_id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:15.9924807+08:00","level":"INFO","msg":"handler: started","stream_id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:17.5263402+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-15T09:38:18.9112354+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-15T09:38:18.9117403+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-15T09:38:19.3665866+08:00","level":"WARN","msg":"No job ingredients found, not creating job artifact"}
+{"time":"2026-05-15T09:38:19.3665866+08:00","level":"WARN","msg":"No source type found, not creating job artifact"}
+{"time":"2026-05-15T09:38:19.3665866+08:00","level":"INFO","msg":"sender: sendDefer: no job artifact to save"}
+{"time":"2026-05-15T09:38:19.9252253+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading console logs","runtime_seconds":1.3272915},{"desc":"uploading media\\images\\plots\\horizon_mae_0_9c20dd1206bda4fd249a.png","runtime_seconds":0.6056599,"progress":"23.2KB/23.2KB"},{"desc":"uploading media\\images\\plots\\variable_mae_0_08611be0c9d8de15abd1.png","runtime_seconds":0.6056599,"progress":"16.4KB/16.4KB"},{"desc":"uploading media\\images\\plots\\prediction_0_4e9136b68dff6d0d84b4.png","runtime_seconds":0.6056599,"progress":"53.4KB/53.4KB"},{"desc":"uploading wandb-summary.json","runtime_seconds":0.6056599,"progress":"964B/964B"},{"desc":"uploading wandb-metadata.json","runtime_seconds":0.5263706,"progress":"920B/920B"},{"desc":"uploading config.yaml","runtime_seconds":0.13814,"progress":"650B/650B"},{"desc":"uploading output.log","runtime_seconds":0.13814,"progress":"240B/240B"}],"total_operations":8}}
+{"time":"2026-05-15T09:38:20.3740476+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-15T09:38:22.7512977+08:00","level":"INFO","msg":"stream: closing","id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:22.7512977+08:00","level":"INFO","msg":"handler: closed","stream_id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:22.7512977+08:00","level":"INFO","msg":"sender: closed","stream_id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:22.7512977+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"gjhhmehz"}
+{"time":"2026-05-15T09:38:22.7518067+08:00","level":"INFO","msg":"stream: closed","id":"gjhhmehz"}

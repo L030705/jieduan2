@@ -1,0 +1,26 @@
+🚀 开始训练流水线 (模型: AGCRN)...
+Epoch: 1 cost time: 408.59s
+Epoch: 1 | Train Loss: 0.4564 Vali Loss: 0.4245
+Validation loss decreased (inf --> 0.424502). Saving model...
+Epoch: 2 cost time: 418.53s
+Epoch: 2 | Train Loss: 0.3653 Vali Loss: 0.4237
+Validation loss decreased (0.424502 --> 0.423652). Saving model...
+Epoch: 3 cost time: 409.15s
+Epoch: 3 | Train Loss: 0.3339 Vali Loss: 0.4160
+Validation loss decreased (0.423652 --> 0.416027). Saving model...
+Epoch: 4 cost time: 398.07s
+Epoch: 4 | Train Loss: 0.3080 Vali Loss: 0.4227
+EarlyStopping counter: 1 out of 5
+Epoch: 5 cost time: 406.72s
+Epoch: 5 | Train Loss: 0.2868 Vali Loss: 0.4565
+EarlyStopping counter: 2 out of 5
+Epoch: 6 cost time: 365.39s
+Epoch: 6 | Train Loss: 0.2638 Vali Loss: 0.4510
+EarlyStopping counter: 3 out of 5
+Epoch: 7 cost time: 353.77s
+Epoch: 7 | Train Loss: 0.2557 Vali Loss: 0.4660
+EarlyStopping counter: 4 out of 5
+Epoch: 8 cost time: 382.53s
+Epoch: 8 | Train Loss: 0.2405 Vali Loss: 0.4857
+EarlyStopping counter: 5 out of 5
+🛑 触发 Early Stopping，训练提前结束！

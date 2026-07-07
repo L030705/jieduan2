@@ -1,0 +1,21 @@
+{"time":"2026-05-29T17:15:35.0961088+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-29T17:15:35.0961088+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260529_171535-nezng43o\\logs\\debug-core.log"}
+{"time":"2026-05-29T17:15:36.2248849+08:00","level":"INFO","msg":"created new stream","id":"nezng43o"}
+{"time":"2026-05-29T17:15:36.2248849+08:00","level":"INFO","msg":"stream: started","id":"nezng43o"}
+{"time":"2026-05-29T17:15:36.2248849+08:00","level":"INFO","msg":"handler: started","stream_id":"nezng43o"}
+{"time":"2026-05-29T17:15:36.2248849+08:00","level":"INFO","msg":"sender: started","stream_id":"nezng43o"}
+{"time":"2026-05-29T17:15:36.2248849+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"nezng43o"}
+{"time":"2026-05-29T17:15:38.4082809+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-29T17:16:14.2382327+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/nezng43o/file_stream\": EOF"}
+{"time":"2026-05-29T17:16:21.313322+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/nezng43o/file_stream\": EOF"}
+{"time":"2026-05-29T17:16:22.1036179+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-29T17:16:22.1041242+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-29T17:16:23.1131823+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading media\\images\\AGCRN_Condition_Bar_Chart_5_fec1f420184aa8a527f7.png","runtime_seconds":0.668503},{"desc":"saving job artifact","runtime_seconds":0.258834}],"total_operations":2}}
+{"time":"2026-05-29T17:16:27.9080896+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-29T17:16:30.8871826+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/nezng43o/file_stream\": EOF"}
+{"time":"2026-05-29T17:16:44.9556832+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/nezng43o/file_stream\": EOF"}
+{"time":"2026-05-29T17:17:12.9222905+08:00","level":"INFO","msg":"stream: closing","id":"nezng43o"}
+{"time":"2026-05-29T17:17:12.9222905+08:00","level":"INFO","msg":"handler: closed","stream_id":"nezng43o"}
+{"time":"2026-05-29T17:17:12.9222905+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"nezng43o"}
+{"time":"2026-05-29T17:17:12.9222905+08:00","level":"INFO","msg":"sender: closed","stream_id":"nezng43o"}
+{"time":"2026-05-29T17:17:12.9227958+08:00","level":"INFO","msg":"stream: closed","id":"nezng43o"}

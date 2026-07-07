@@ -1,0 +1,34 @@
+{"time":"2026-05-20T16:06:02.3786107+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-20T16:06:02.3786107+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260520_160602-vo4da4tq\\logs\\debug-core.log"}
+{"time":"2026-05-20T16:06:02.5026741+08:00","level":"INFO","msg":"created new stream","id":"vo4da4tq"}
+{"time":"2026-05-20T16:06:02.5026741+08:00","level":"INFO","msg":"stream: started","id":"vo4da4tq"}
+{"time":"2026-05-20T16:06:02.5026741+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"vo4da4tq"}
+{"time":"2026-05-20T16:06:02.5026741+08:00","level":"INFO","msg":"handler: started","stream_id":"vo4da4tq"}
+{"time":"2026-05-20T16:06:02.5026741+08:00","level":"INFO","msg":"sender: started","stream_id":"vo4da4tq"}
+{"time":"2026-05-20T16:06:04.7772473+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-20T16:06:11.3300702+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:06:18.4762411+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:06:53.5014022+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": unexpected EOF"}
+{"time":"2026-05-20T16:07:24.7825757+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:07:31.9853132+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:08:20.5944377+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:08:27.8158659+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:09:04.0588347+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:09:11.3242232+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:09:25.5586205+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": unexpected EOF"}
+{"time":"2026-05-20T16:09:32.6746501+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:09:39.9925358+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-20T16:09:42.4101906+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": EOF"}
+{"time":"2026-05-20T16:09:47.0808725+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-20T16:09:47.3429519+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-20T16:09:47.3434588+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-20T16:09:48.3443043+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading history, summary, console logs","runtime_seconds":30.8050691}],"total_operations":1}}
+{"time":"2026-05-20T16:10:02.2288911+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-20T16:10:28.8841967+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": unexpected EOF"}
+{"time":"2026-05-20T16:10:48.7377396+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading history, summary, console logs","runtime_seconds":15.9625198}],"total_operations":1}}
+{"time":"2026-05-20T16:11:03.666123+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/vo4da4tq/file_stream\": unexpected EOF"}
+{"time":"2026-05-20T16:11:08.8044933+08:00","level":"INFO","msg":"stream: closing","id":"vo4da4tq"}
+{"time":"2026-05-20T16:11:08.8044933+08:00","level":"INFO","msg":"handler: closed","stream_id":"vo4da4tq"}
+{"time":"2026-05-20T16:11:08.8044933+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"vo4da4tq"}
+{"time":"2026-05-20T16:11:08.8044933+08:00","level":"INFO","msg":"sender: closed","stream_id":"vo4da4tq"}
+{"time":"2026-05-20T16:11:08.8044933+08:00","level":"INFO","msg":"stream: closed","id":"vo4da4tq"}

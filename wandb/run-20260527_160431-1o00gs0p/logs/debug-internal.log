@@ -1,0 +1,19 @@
+{"time":"2026-05-27T16:04:31.764882+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-27T16:04:31.764882+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260527_160431-1o00gs0p\\logs\\debug-core.log"}
+{"time":"2026-05-27T16:04:33.0621982+08:00","level":"INFO","msg":"created new stream","id":"1o00gs0p"}
+{"time":"2026-05-27T16:04:33.0621982+08:00","level":"INFO","msg":"stream: started","id":"1o00gs0p"}
+{"time":"2026-05-27T16:04:33.0621982+08:00","level":"INFO","msg":"handler: started","stream_id":"1o00gs0p"}
+{"time":"2026-05-27T16:04:33.0621982+08:00","level":"INFO","msg":"sender: started","stream_id":"1o00gs0p"}
+{"time":"2026-05-27T16:04:33.0621982+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"1o00gs0p"}
+{"time":"2026-05-27T16:04:45.1904623+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-27T16:04:48.4353514+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-27T16:04:54.5556437+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-27T16:05:16.2340397+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-27T16:05:35.9302285+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"INFO","msg":"stream: closing","id":"1o00gs0p"}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"ERROR","msg":"sender: upsertRun:","error":"failed to upsert bucket: api: failed sending: context canceled"}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"1o00gs0p"}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"INFO","msg":"handler: closed","stream_id":"1o00gs0p"}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"WARN","msg":"runwork: ignoring record after close","work":{"Record":{"RecordType":{"Request":{"RequestType":{"Defer":{}}}},"control":{"always_send":true}}}}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"INFO","msg":"sender: closed","stream_id":"1o00gs0p"}
+{"time":"2026-05-27T16:06:02.5283121+08:00","level":"INFO","msg":"stream: closed","id":"1o00gs0p"}

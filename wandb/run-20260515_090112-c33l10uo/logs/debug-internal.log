@@ -1,0 +1,8 @@
+{"time":"2026-05-15T09:01:12.5277272+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-15T09:01:12.5277272+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260515_090112-c33l10uo\\logs\\debug-core.log"}
+{"time":"2026-05-15T09:01:13.7025246+08:00","level":"INFO","msg":"created new stream","id":"c33l10uo"}
+{"time":"2026-05-15T09:01:13.7030535+08:00","level":"INFO","msg":"stream: started","id":"c33l10uo"}
+{"time":"2026-05-15T09:01:13.7030535+08:00","level":"INFO","msg":"handler: started","stream_id":"c33l10uo"}
+{"time":"2026-05-15T09:01:13.7030535+08:00","level":"INFO","msg":"sender: started","stream_id":"c33l10uo"}
+{"time":"2026-05-15T09:01:13.7030535+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"c33l10uo"}
+{"time":"2026-05-15T09:01:15.3758073+08:00","level":"INFO","msg":"Starting system monitor"}

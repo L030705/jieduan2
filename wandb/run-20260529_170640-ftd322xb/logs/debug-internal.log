@@ -1,0 +1,20 @@
+{"time":"2026-05-29T17:06:40.212624+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-29T17:06:40.2131544+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260529_170640-ftd322xb\\logs\\debug-core.log"}
+{"time":"2026-05-29T17:06:41.44147+08:00","level":"INFO","msg":"created new stream","id":"ftd322xb"}
+{"time":"2026-05-29T17:06:41.44147+08:00","level":"INFO","msg":"stream: started","id":"ftd322xb"}
+{"time":"2026-05-29T17:06:41.44147+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"ftd322xb"}
+{"time":"2026-05-29T17:06:41.44147+08:00","level":"INFO","msg":"handler: started","stream_id":"ftd322xb"}
+{"time":"2026-05-29T17:06:41.44147+08:00","level":"INFO","msg":"sender: started","stream_id":"ftd322xb"}
+{"time":"2026-05-29T17:06:45.5997719+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-29T17:07:26.2422877+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-29T17:07:26.4611037+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-29T17:07:27.2534492+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading media\\images\\Plots\\Horizon_Degradation_Curve_0_b766d9fd9f357a9717f4.png","runtime_seconds":0.71252,"progress":"64.0KB/244.7KB"},{"desc":"uploading wandb-summary.json","runtime_seconds":0.3929154,"progress":"2.0KB/2.0KB"},{"desc":"saving job artifact","runtime_seconds":0.3285395},{"desc":"uploading config.yaml","runtime_seconds":0.0312522,"progress":"603B/603B"},{"desc":"uploading output.log","runtime_seconds":0.0312522,"progress":"1.4KB/1.4KB"}],"total_operations":5}}
+{"time":"2026-05-29T17:07:32.3184711+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-29T17:07:36.4372527+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/ftd322xb/file_stream\": EOF"}
+{"time":"2026-05-29T17:07:44.778444+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/ftd322xb/file_stream\": EOF"}
+{"time":"2026-05-29T17:07:51.9196701+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/ftd322xb/file_stream\": EOF"}
+{"time":"2026-05-29T17:08:01.6737249+08:00","level":"INFO","msg":"stream: closing","id":"ftd322xb"}
+{"time":"2026-05-29T17:08:01.6737249+08:00","level":"INFO","msg":"handler: closed","stream_id":"ftd322xb"}
+{"time":"2026-05-29T17:08:01.6737249+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"ftd322xb"}
+{"time":"2026-05-29T17:08:01.6737249+08:00","level":"INFO","msg":"sender: closed","stream_id":"ftd322xb"}
+{"time":"2026-05-29T17:08:01.6744232+08:00","level":"INFO","msg":"stream: closed","id":"ftd322xb"}

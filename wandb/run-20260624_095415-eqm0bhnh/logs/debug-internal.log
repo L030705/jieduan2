@@ -1,0 +1,18 @@
+{"time":"2026-06-24T09:54:15.7498833+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-06-24T09:54:15.7498833+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260624_095415-eqm0bhnh\\logs\\debug-core.log"}
+{"time":"2026-06-24T09:54:17.2552216+08:00","level":"INFO","msg":"created new stream","id":"eqm0bhnh"}
+{"time":"2026-06-24T09:54:17.2552216+08:00","level":"INFO","msg":"stream: started","id":"eqm0bhnh"}
+{"time":"2026-06-24T09:54:17.2552216+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"eqm0bhnh"}
+{"time":"2026-06-24T09:54:17.2552216+08:00","level":"INFO","msg":"sender: started","stream_id":"eqm0bhnh"}
+{"time":"2026-06-24T09:54:17.2552216+08:00","level":"INFO","msg":"handler: started","stream_id":"eqm0bhnh"}
+{"time":"2026-06-24T09:54:18.3979753+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-06-24T09:55:02.8830579+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/eqm0bhnh/file_stream\": EOF"}
+{"time":"2026-06-24T09:55:19.895975+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-06-24T09:55:19.8964798+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-06-24T09:55:20.9080061+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading history, console logs","runtime_seconds":0.886971},{"desc":"uploading wandb-summary.json","runtime_seconds":0.346586},{"desc":"saving job artifact","runtime_seconds":0.3371652},{"desc":"uploading config.yaml","runtime_seconds":0.01589},{"desc":"uploading output.log","runtime_seconds":0.01589}],"total_operations":5}}
+{"time":"2026-06-24T09:55:24.5875648+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-24T09:55:26.5382439+08:00","level":"INFO","msg":"stream: closing","id":"eqm0bhnh"}
+{"time":"2026-06-24T09:55:26.5382439+08:00","level":"INFO","msg":"handler: closed","stream_id":"eqm0bhnh"}
+{"time":"2026-06-24T09:55:26.5382439+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"eqm0bhnh"}
+{"time":"2026-06-24T09:55:26.5382439+08:00","level":"INFO","msg":"sender: closed","stream_id":"eqm0bhnh"}
+{"time":"2026-06-24T09:55:26.5387518+08:00","level":"INFO","msg":"stream: closed","id":"eqm0bhnh"}

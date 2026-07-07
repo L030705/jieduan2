@@ -1,0 +1,18 @@
+{"time":"2026-05-25T10:23:19.2166892+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-25T10:23:19.2166892+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260525_102319-ni278hpr\\logs\\debug-core.log"}
+{"time":"2026-05-25T10:23:21.3674655+08:00","level":"INFO","msg":"created new stream","id":"ni278hpr"}
+{"time":"2026-05-25T10:23:21.3674655+08:00","level":"INFO","msg":"stream: started","id":"ni278hpr"}
+{"time":"2026-05-25T10:23:21.3674655+08:00","level":"INFO","msg":"handler: started","stream_id":"ni278hpr"}
+{"time":"2026-05-25T10:23:21.3674655+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"ni278hpr"}
+{"time":"2026-05-25T10:23:21.3674655+08:00","level":"INFO","msg":"sender: started","stream_id":"ni278hpr"}
+{"time":"2026-05-25T10:23:26.3774334+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-25T10:23:30.6998557+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-25T10:23:38.0390317+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-25T10:23:38.0395361+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-25T10:23:39.0443285+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.613946},{"desc":"uploading config.yaml","runtime_seconds":0.293486,"progress":"802B/802B"},{"desc":"uploading output.log","runtime_seconds":0.293486,"progress":"1.8KB/1.8KB"}],"total_operations":3}}
+{"time":"2026-05-25T10:23:39.5256282+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-25T10:23:42.5051116+08:00","level":"INFO","msg":"stream: closing","id":"ni278hpr"}
+{"time":"2026-05-25T10:23:42.5051116+08:00","level":"INFO","msg":"handler: closed","stream_id":"ni278hpr"}
+{"time":"2026-05-25T10:23:42.5051116+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"ni278hpr"}
+{"time":"2026-05-25T10:23:42.5051116+08:00","level":"INFO","msg":"sender: closed","stream_id":"ni278hpr"}
+{"time":"2026-05-25T10:23:42.5051116+08:00","level":"INFO","msg":"stream: closed","id":"ni278hpr"}

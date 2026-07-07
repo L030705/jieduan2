@@ -1,0 +1,20 @@
+{"time":"2026-05-15T10:27:04.5764272+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-15T10:27:04.5764272+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260515_102704-sfe4fevv\\logs\\debug-core.log"}
+{"time":"2026-05-15T10:27:05.6982572+08:00","level":"INFO","msg":"created new stream","id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:05.6987967+08:00","level":"INFO","msg":"stream: started","id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:05.6987967+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:05.6987967+08:00","level":"INFO","msg":"handler: started","stream_id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:05.6987967+08:00","level":"INFO","msg":"sender: started","stream_id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:07.3248028+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-15T10:27:25.5486037+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-15T10:27:25.5491084+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-15T10:27:26.2752927+08:00","level":"WARN","msg":"No job ingredients found, not creating job artifact"}
+{"time":"2026-05-15T10:27:26.2752927+08:00","level":"WARN","msg":"No source type found, not creating job artifact"}
+{"time":"2026-05-15T10:27:26.2752927+08:00","level":"INFO","msg":"sender: sendDefer: no job artifact to save"}
+{"time":"2026-05-15T10:27:26.5563389+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading media\\images\\plots\\horizon_mae_0_41742544c4d399f3be8a.png","runtime_seconds":0.5578917,"progress":"25.1KB/25.1KB"},{"desc":"uploading media\\images\\plots\\variable_mae_0_a5dffa00c8fb46dd6488.png","runtime_seconds":0.5578917,"progress":"17.1KB/17.1KB"},{"desc":"uploading media\\images\\plots\\prediction_0_b7a82a8ff5e9c83ecdb0.png","runtime_seconds":0.5578917,"progress":"52.5KB/52.5KB"},{"desc":"uploading wandb-summary.json","runtime_seconds":0.5578917,"progress":"959B/959B"}],"total_operations":4}}
+{"time":"2026-05-15T10:27:27.3252883+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-15T10:27:29.9222955+08:00","level":"INFO","msg":"stream: closing","id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:29.9222955+08:00","level":"INFO","msg":"handler: closed","stream_id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:29.9222955+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:29.9222955+08:00","level":"INFO","msg":"sender: closed","stream_id":"sfe4fevv"}
+{"time":"2026-05-15T10:27:29.9222955+08:00","level":"INFO","msg":"stream: closed","id":"sfe4fevv"}

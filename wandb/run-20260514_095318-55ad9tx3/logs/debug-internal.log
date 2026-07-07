@@ -1,0 +1,8 @@
+{"time":"2026-05-14T09:53:18.8412388+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-14T09:53:18.8417732+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260514_095318-55ad9tx3\\logs\\debug-core.log"}
+{"time":"2026-05-14T09:53:20.263235+08:00","level":"INFO","msg":"created new stream","id":"55ad9tx3"}
+{"time":"2026-05-14T09:53:20.263235+08:00","level":"INFO","msg":"stream: started","id":"55ad9tx3"}
+{"time":"2026-05-14T09:53:20.263235+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"55ad9tx3"}
+{"time":"2026-05-14T09:53:20.263235+08:00","level":"INFO","msg":"sender: started","stream_id":"55ad9tx3"}
+{"time":"2026-05-14T09:53:20.263235+08:00","level":"INFO","msg":"handler: started","stream_id":"55ad9tx3"}
+{"time":"2026-05-14T09:53:21.6388363+08:00","level":"INFO","msg":"Starting system monitor"}

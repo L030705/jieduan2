@@ -1,0 +1,4 @@
+🚀 开始 Evaluate Pipeline 验证 (当前模型: PatchTST)...
+📥 正在加载预训练权重: checkpoints/PatchTST_best.pth
+✅ PatchTST 评估完成！MAE: 2.0719, RMSE: 3.5167
+📈 结果已同步至 wandb 页面。

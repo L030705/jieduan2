@@ -1,0 +1,41 @@
+🚀 开始训练流水线 (模型: iTransformer)...
+Epoch: 1 cost time: 8.16s
+Epoch: 1 | Train Loss: 0.5574 Vali Loss: 0.3571
+Validation loss decreased (inf --> 0.357088). Saving model...
+Epoch: 2 cost time: 8.46s
+Epoch: 2 | Train Loss: 0.3739 Vali Loss: 0.3375
+Validation loss decreased (0.357088 --> 0.337476). Saving model...
+Epoch: 3 cost time: 9.11s
+Epoch: 3 | Train Loss: 0.3467 Vali Loss: 0.3396
+EarlyStopping counter: 1 out of 5
+Epoch: 4 cost time: 8.89s
+Epoch: 4 | Train Loss: 0.3334 Vali Loss: 0.3441
+EarlyStopping counter: 2 out of 5
+Epoch: 5 cost time: 10.92s
+Epoch: 5 | Train Loss: 0.3248 Vali Loss: 0.3356
+Validation loss decreased (0.337476 --> 0.335629). Saving model...
+Epoch: 6 cost time: 12.39s
+Epoch: 6 | Train Loss: 0.3181 Vali Loss: 0.3354
+Validation loss decreased (0.335629 --> 0.335351). Saving model...
+Epoch: 7 cost time: 12.84s
+Epoch: 7 | Train Loss: 0.3126 Vali Loss: 0.3281
+Validation loss decreased (0.335351 --> 0.328077). Saving model...
+Epoch: 8 cost time: 11.47s
+Epoch: 8 | Train Loss: 0.3091 Vali Loss: 0.3235
+Validation loss decreased (0.328077 --> 0.323545). Saving model...
+Epoch: 9 cost time: 10.95s
+Epoch: 9 | Train Loss: 0.3048 Vali Loss: 0.3239
+EarlyStopping counter: 1 out of 5
+Epoch: 10 cost time: 11.04s
+Epoch: 10 | Train Loss: 0.3022 Vali Loss: 0.3274
+EarlyStopping counter: 2 out of 5
+Epoch: 11 cost time: 8.10s
+Epoch: 11 | Train Loss: 0.2984 Vali Loss: 0.3333
+EarlyStopping counter: 3 out of 5
+Epoch: 12 cost time: 8.42s
+Epoch: 12 | Train Loss: 0.2966 Vali Loss: 0.3286
+EarlyStopping counter: 4 out of 5
+Epoch: 13 cost time: 8.33s
+Epoch: 13 | Train Loss: 0.2940 Vali Loss: 0.3248
+EarlyStopping counter: 5 out of 5
+🛑 触发 Early Stopping，训练提前结束！

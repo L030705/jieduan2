@@ -1,0 +1,29 @@
+🚀 开始训练流水线 (模型: DLinear)...
+Epoch: 1 cost time: 1.06s
+Epoch: 1 | Train Loss: 0.3714 Vali Loss: 0.3265
+Validation loss decreased (inf --> 0.326510). Saving model...
+Epoch: 2 cost time: 1.01s
+Epoch: 2 | Train Loss: 0.3287 Vali Loss: 0.3229
+Validation loss decreased (0.326510 --> 0.322877). Saving model...
+Epoch: 3 cost time: 1.01s
+Epoch: 3 | Train Loss: 0.3268 Vali Loss: 0.3260
+EarlyStopping counter: 1 out of 5
+Epoch: 4 cost time: 1.00s
+Epoch: 4 | Train Loss: 0.3263 Vali Loss: 0.3175
+Validation loss decreased (0.322877 --> 0.317516). Saving model...
+Epoch: 5 cost time: 1.04s
+Epoch: 5 | Train Loss: 0.3266 Vali Loss: 0.3267
+EarlyStopping counter: 1 out of 5
+Epoch: 6 cost time: 1.05s
+Epoch: 6 | Train Loss: 0.3259 Vali Loss: 0.3221
+EarlyStopping counter: 2 out of 5
+Epoch: 7 cost time: 1.01s
+Epoch: 7 | Train Loss: 0.3262 Vali Loss: 0.3186
+EarlyStopping counter: 3 out of 5
+Epoch: 8 cost time: 1.01s
+Epoch: 8 | Train Loss: 0.3263 Vali Loss: 0.3216
+EarlyStopping counter: 4 out of 5
+Epoch: 9 cost time: 1.07s
+Epoch: 9 | Train Loss: 0.3261 Vali Loss: 0.3224
+EarlyStopping counter: 5 out of 5
+🛑 触发 Early Stopping，训练提前结束！

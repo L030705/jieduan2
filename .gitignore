@@ -1,32 +1,20 @@
-# 1. 忽略缓存与刚才误触产生的测试垃圾
+# Python 缓存
 __pycache__/
-*.py[cod]
-.coverage
-htmlcov/
-.pytest_cache/
+*.pyc
+
+# IDE 配置文件
 .vscode/
 .idea/
 
-# 2. 🚫 拦截实验输出与模型权重
-checkpoints/
-analysis_results/
-failure_cases/
-wandb/
-*.pth
-*.png
-*.jpg
-
-# 3. 📊 数据集精准放行规则 (只放行这一个小文件，其余全部拦截)
+# 数据集和分析结果缓存 (防止超大文件上传失败)
 *.csv
-!data/ETTh1.csv
+*.npy
+*.npz
 
-# 留在本地但不上传 GitHub 的历史文件
-models/dlinear.py
-models/mtgnn.py
-models/patchtst.py
-models/persistence.py
-datasets/electricity_dataset.py
-scripts/test.py
-trainers/
-utils/scaler.py
-utils/visualization.py
+# 模型权重文件 (绝对不能传)
+*.pth
+*.pt
+*.ckpt
+
+# 分析结果目录 (先忽略庞大的矩阵和生成的图表)
+analysis_results/

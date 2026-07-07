@@ -1,0 +1,30 @@
+
+=================================================================
+⏳ 启动时间衰减分析 (Horizon-wise): ITRANSFORMER vs SELF_ONLY
+=================================================================
+
+Average degradation over all horizons: +0.1005
+
+📏 里程碑退化节点 (Milestone Degradation Table)
+Horizon    | Δ (Graph - Self) | Status
+---------------------------------------------
+1          |    +0.3740      | 🚨 Harmful
+24         |    +0.1051      | 🚨 Harmful
+48         |    +0.0938      | 🚨 Harmful
+96         |    +0.0329      | 🚨 Harmful
+✅ CSV 数据已落盘至: ./analysis_results\itransformer_horizon_data.csv
+
+=================================================================
+⏳ 启动时间衰减分析 (Horizon-wise): AGCRN vs SELF_ONLY
+=================================================================
+
+Average degradation over all horizons: +0.3021
+
+📏 里程碑退化节点 (Milestone Degradation Table)
+Horizon    | Δ (Graph - Self) | Status
+---------------------------------------------
+1          |    +0.2828      | 🚨 Harmful
+24         |    +0.2091      | 🚨 Harmful
+48         |    +0.2821      | 🚨 Harmful
+96         |    +0.2740      | 🚨 Harmful
+✅ CSV 数据已落盘至: ./analysis_results\agcrn_horizon_data.csv

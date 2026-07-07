@@ -1,0 +1,18 @@
+{"time":"2026-05-29T17:19:33.0151365+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-29T17:19:33.0151365+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260529_171933-39pf31et\\logs\\debug-core.log"}
+{"time":"2026-05-29T17:19:34.2484572+08:00","level":"INFO","msg":"created new stream","id":"39pf31et"}
+{"time":"2026-05-29T17:19:34.2489953+08:00","level":"INFO","msg":"stream: started","id":"39pf31et"}
+{"time":"2026-05-29T17:19:34.2489953+08:00","level":"INFO","msg":"handler: started","stream_id":"39pf31et"}
+{"time":"2026-05-29T17:19:34.2489953+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"39pf31et"}
+{"time":"2026-05-29T17:19:34.2489953+08:00","level":"INFO","msg":"sender: started","stream_id":"39pf31et"}
+{"time":"2026-05-29T17:19:39.2651807+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": EOF"}
+{"time":"2026-05-29T17:19:45.3300069+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-29T17:20:24.1482648+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-29T17:20:24.1490272+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-29T17:20:25.1627729+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading media\\images\\AGCRN_Horizon_Decay_Curve_3_13452adab2d34b936c63.png","runtime_seconds":0.7099315},{"desc":"uploading wandb-summary.json","runtime_seconds":0.1438404},{"desc":"saving job artifact","runtime_seconds":0.1339186}],"total_operations":3}}
+{"time":"2026-05-29T17:20:37.1459995+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-29T17:20:42.0879811+08:00","level":"INFO","msg":"stream: closing","id":"39pf31et"}
+{"time":"2026-05-29T17:20:42.0879811+08:00","level":"INFO","msg":"handler: closed","stream_id":"39pf31et"}
+{"time":"2026-05-29T17:20:42.0879811+08:00","level":"INFO","msg":"sender: closed","stream_id":"39pf31et"}
+{"time":"2026-05-29T17:20:42.0879811+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"39pf31et"}
+{"time":"2026-05-29T17:20:42.0884883+08:00","level":"INFO","msg":"stream: closed","id":"39pf31et"}

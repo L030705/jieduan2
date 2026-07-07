@@ -1,0 +1,9 @@
+🚀 开始训练流水线 (模型: self_only)...
+Traceback (most recent call last):
+  File "d:/Electricity_Load_Project/scripts/train.py", line 113, in <module>
+    train()
+  File "d:/Electricity_Load_Project/scripts/train.py", line 56, in train
+    model = get_model(Config).to(Config.device)
+  File "d:/Electricity_Load_Project/scripts/train.py", line 27, in get_model
+    return Model(config)
+TypeError: __init__() missing 1 required positional argument: 'pred_len'

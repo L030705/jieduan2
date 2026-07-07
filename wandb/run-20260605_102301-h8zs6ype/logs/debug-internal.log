@@ -1,0 +1,22 @@
+{"time":"2026-06-05T10:23:01.370039+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-06-05T10:23:01.370039+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260605_102301-h8zs6ype\\logs\\debug-core.log"}
+{"time":"2026-06-05T10:23:02.8053463+08:00","level":"INFO","msg":"created new stream","id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:02.8059039+08:00","level":"INFO","msg":"stream: started","id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:02.8059039+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:02.8059039+08:00","level":"INFO","msg":"handler: started","stream_id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:02.8059039+08:00","level":"INFO","msg":"sender: started","stream_id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:03.9540658+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-06-05T10:23:05.582987+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/h8zs6ype/file_stream\": EOF"}
+{"time":"2026-06-05T10:23:08.5692247+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/h8zs6ype/file_stream\": EOF"}
+{"time":"2026-06-05T10:23:35.5702622+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/h8zs6ype/file_stream\": EOF"}
+{"time":"2026-06-05T10:23:38.3381666+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/h8zs6ype/file_stream\": EOF"}
+{"time":"2026-06-05T10:23:48.8475619+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-06-05T10:23:48.8486894+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-06-05T10:23:49.8529253+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading media\\images\\Plots\\Horizon_Degradation_Curve_0_c538970a6f691d21c28f.png","runtime_seconds":0.6982862,"progress":"303.6KB/303.6KB"},{"desc":"uploading wandb-summary.json","runtime_seconds":0.2888988,"progress":"2.5KB/2.5KB"},{"desc":"saving job artifact","runtime_seconds":0.27932}],"total_operations":3}}
+{"time":"2026-06-05T10:23:53.0601728+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-05T10:23:53.630699+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/h8zs6ype/file_stream\": EOF"}
+{"time":"2026-06-05T10:23:57.6308798+08:00","level":"INFO","msg":"stream: closing","id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:57.6308798+08:00","level":"INFO","msg":"handler: closed","stream_id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:57.6308798+08:00","level":"INFO","msg":"sender: closed","stream_id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:57.6308798+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"h8zs6ype"}
+{"time":"2026-06-05T10:23:57.6313876+08:00","level":"INFO","msg":"stream: closed","id":"h8zs6ype"}

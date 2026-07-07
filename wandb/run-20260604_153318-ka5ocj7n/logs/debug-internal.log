@@ -1,0 +1,20 @@
+{"time":"2026-06-04T15:33:18.4354783+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-06-04T15:33:18.4354783+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260604_153318-ka5ocj7n\\logs\\debug-core.log"}
+{"time":"2026-06-04T15:33:19.5582977+08:00","level":"INFO","msg":"created new stream","id":"ka5ocj7n"}
+{"time":"2026-06-04T15:33:19.5582977+08:00","level":"INFO","msg":"stream: started","id":"ka5ocj7n"}
+{"time":"2026-06-04T15:33:19.5582977+08:00","level":"INFO","msg":"sender: started","stream_id":"ka5ocj7n"}
+{"time":"2026-06-04T15:33:19.5582977+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"ka5ocj7n"}
+{"time":"2026-06-04T15:33:19.5582977+08:00","level":"INFO","msg":"handler: started","stream_id":"ka5ocj7n"}
+{"time":"2026-06-04T15:33:20.8023297+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-06-04T15:33:37.6370315+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/ka5ocj7n/file_stream\": EOF"}
+{"time":"2026-06-04T15:34:07.8540321+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/ka5ocj7n/file_stream\": EOF"}
+{"time":"2026-06-04T15:34:10.5794696+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/ka5ocj7n/file_stream\": EOF"}
+{"time":"2026-06-04T15:34:23.4480769+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-06-04T15:34:23.4486168+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-06-04T15:34:24.4513313+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":0.145048}],"total_operations":1}}
+{"time":"2026-06-04T15:34:26.5452992+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-04T15:34:28.6922627+08:00","level":"INFO","msg":"stream: closing","id":"ka5ocj7n"}
+{"time":"2026-06-04T15:34:28.6922627+08:00","level":"INFO","msg":"handler: closed","stream_id":"ka5ocj7n"}
+{"time":"2026-06-04T15:34:28.6922627+08:00","level":"INFO","msg":"sender: closed","stream_id":"ka5ocj7n"}
+{"time":"2026-06-04T15:34:28.6922627+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"ka5ocj7n"}
+{"time":"2026-06-04T15:34:28.6927678+08:00","level":"INFO","msg":"stream: closed","id":"ka5ocj7n"}

@@ -1,0 +1,19 @@
+{"time":"2026-05-26T15:50:01.7422863+08:00","level":"INFO","msg":"using version","core version":"0.18.7"}
+{"time":"2026-05-26T15:50:01.7428075+08:00","level":"INFO","msg":"created symlink","path":"D:\\Electricity_Load_Project\\wandb\\run-20260526_155001-9c6wyp9z\\logs\\debug-core.log"}
+{"time":"2026-05-26T15:50:03.0565982+08:00","level":"INFO","msg":"created new stream","id":"9c6wyp9z"}
+{"time":"2026-05-26T15:50:03.0571565+08:00","level":"INFO","msg":"stream: started","id":"9c6wyp9z"}
+{"time":"2026-05-26T15:50:03.0571565+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"9c6wyp9z"}
+{"time":"2026-05-26T15:50:03.0571565+08:00","level":"INFO","msg":"handler: started","stream_id":"9c6wyp9z"}
+{"time":"2026-05-26T15:50:03.0571565+08:00","level":"INFO","msg":"sender: started","stream_id":"9c6wyp9z"}
+{"time":"2026-05-26T15:50:04.5421109+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-05-26T15:50:25.7048359+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/9c6wyp9z/file_stream\": EOF"}
+{"time":"2026-05-26T15:50:32.9980732+08:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/9c6wyp9z/file_stream\": EOF"}
+{"time":"2026-05-26T15:51:24.8749739+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-05-26T15:51:25.4016263+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-05-26T15:51:25.8763891+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading artifact run-9c6wyp9z-TopFailureCasesGallery","runtime_seconds":29.9571327,"subtasks":[{"desc":"media/images/2a1abc8465ba65480f0e/Rank3_idx29.png","runtime_seconds":27.7501901,"progress":"226.9KB/226.9KB"},{"desc":"media/images/2ee4712522ea74fd40b0/Rank3_idx1419.png","runtime_seconds":27.7501901,"progress":"192.2KB/192.2KB"},{"desc":"media/images/54af8f5e9cbd32bec553/Rank1_idx30.png","runtime_seconds":27.7501901,"progress":"224.2KB/224.2KB"},{"desc":"media/images/0cbb77d6f3a4249df638/Rank5_idx28.png","runtime_seconds":27.7501901,"progress":"225.7KB/225.7KB"},{"desc":"media/images/30288b1ddd4175af1c0b/Rank4_idx32.png","runtime_seconds":27.7501901,"progress":"226.2KB/226.2KB"},{"desc":"media/images/fb2446f888da4657e27e/Rank2_idx1424.png","runtime_seconds":27.7501901,"progress":"190.2KB/190.2KB"},{"desc":"media/images/d379b69de5b881ee7f21/Rank1_idx1423.png","runtime_seconds":27.7501901,"progress":"190.2KB/190.2KB"},{"desc":"media/images/1290bce699644960731b/Rank2_idx31.png","runtime_seconds":27.7496594,"progress":"224.6KB/224.6KB"}]},{"desc":"uploading wandb-summary.json","runtime_seconds":0.1518826,"progress":"764B/764B"}],"total_operations":2}}
+{"time":"2026-05-26T15:51:35.0214009+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-26T15:51:40.2961683+08:00","level":"INFO","msg":"stream: closing","id":"9c6wyp9z"}
+{"time":"2026-05-26T15:51:40.2961683+08:00","level":"INFO","msg":"handler: closed","stream_id":"9c6wyp9z"}
+{"time":"2026-05-26T15:51:40.2961683+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"9c6wyp9z"}
+{"time":"2026-05-26T15:51:40.2961683+08:00","level":"INFO","msg":"sender: closed","stream_id":"9c6wyp9z"}
+{"time":"2026-05-26T15:51:40.2966735+08:00","level":"INFO","msg":"stream: closed","id":"9c6wyp9z"}

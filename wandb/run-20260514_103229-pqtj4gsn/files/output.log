@@ -1,0 +1,4 @@
+🚀 开始 Evaluate Pipeline 验证 (当前模型: DLinear)...
+📥 正在加载预训练权重: checkpoints/DLinear_best.pth
+✅ DLinear 评估完成！MAE: 2.0990, RMSE: 3.5754
+📈 结果已同步至 wandb 页面。

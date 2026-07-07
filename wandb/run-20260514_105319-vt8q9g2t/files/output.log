@@ -1,0 +1,4 @@
+🚀 开始 Evaluate Pipeline 验证 (当前模型: iTransformer)...
+📥 正在加载预训练权重: checkpoints/iTransformer_best.pth
+✅ iTransformer 评估完成！MAE: 2.1685, RMSE: 3.5687
+📈 结果已同步至 wandb 页面。

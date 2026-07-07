@@ -1,0 +1,32 @@
+2026-05-15 09:02:56,476 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Current SDK version is 0.18.7
+2026-05-15 09:02:56,480 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Configure stats pid to 12456
+2026-05-15 09:02:56,480 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Loading settings from C:\Users\李江鹏1\.config\wandb\settings
+2026-05-15 09:02:56,480 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Loading settings from D:\Electricity_Load_Project\wandb\settings
+2026-05-15 09:02:56,480 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'api_key': '***REDACTED***'}
+2026-05-15 09:02:56,480 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'scripts\\train.py', 'program_abspath': 'd:\\Electricity_Load_Project\\scripts\\train.py', 'program': 'd:/Electricity_Load_Project/scripts/train.py'}
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_setup.py:_flush():79] Applying login settings: {}
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_init.py:_log_setup():533] Logging user logs to D:\Electricity_Load_Project\wandb\run-20260515_090256-epjpin6z\logs\debug.log
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_init.py:_log_setup():534] Logging internal logs to D:\Electricity_Load_Project\wandb\run-20260515_090256-epjpin6z\logs\debug-internal.log
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_init.py:init():619] calling init triggers
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_init.py:init():627] wandb.init called with sweep_config: {}
+config: {'model': 'PatchTST', 'learning_rate': 0.0001, 'epochs': 50, 'batch_size': 8, 'seq_len': 96, 'pred_len': 96, 'patience': 5}
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_init.py:init():669] starting backend
+2026-05-15 09:02:56,481 INFO    MainThread:12456 [wandb_init.py:init():673] sending inform_init request
+2026-05-15 09:02:56,484 INFO    MainThread:12456 [backend.py:_multiprocessing_setup():106] multiprocessing start_methods=spawn, using: spawn
+2026-05-15 09:02:56,485 INFO    MainThread:12456 [wandb_init.py:init():686] backend started and connected
+2026-05-15 09:02:56,490 INFO    MainThread:12456 [wandb_init.py:init():781] updated telemetry
+2026-05-15 09:02:56,492 INFO    MainThread:12456 [wandb_init.py:init():814] communicating run to backend with 90.0 second timeout
+2026-05-15 09:02:59,135 INFO    MainThread:12456 [wandb_init.py:init():867] starting run threads in backend
+2026-05-15 09:02:59,231 INFO    MainThread:12456 [wandb_run.py:_console_start():2456] atexit reg
+2026-05-15 09:02:59,231 INFO    MainThread:12456 [wandb_run.py:_redirect():2305] redirect: wrap_raw
+2026-05-15 09:02:59,232 INFO    MainThread:12456 [wandb_run.py:_redirect():2370] Wrapping output streams.
+2026-05-15 09:02:59,232 INFO    MainThread:12456 [wandb_run.py:_redirect():2395] Redirects installed.
+2026-05-15 09:02:59,234 INFO    MainThread:12456 [wandb_init.py:init():911] run started, returning control to user process
+2026-05-15 09:23:08,088 INFO    MainThread:12456 [wandb_run.py:_finish():2155] finishing run jiangpeng-mtsf-hebei-university-of-science-and-technology/Electricity_Load_Project/epjpin6z
+2026-05-15 09:23:08,088 INFO    MainThread:12456 [wandb_run.py:_atexit_cleanup():2420] got exitcode: 0
+2026-05-15 09:23:08,088 INFO    MainThread:12456 [wandb_run.py:_restore():2402] restore
+2026-05-15 09:23:08,088 INFO    MainThread:12456 [wandb_run.py:_restore():2408] restore done
+2026-05-15 09:23:12,975 INFO    MainThread:12456 [wandb_run.py:_footer_history_summary_info():3960] rendering history
+2026-05-15 09:23:12,975 INFO    MainThread:12456 [wandb_run.py:_footer_history_summary_info():3992] rendering summary
+2026-05-15 09:23:12,975 INFO    MainThread:12456 [wandb_run.py:_footer_sync_info():3921] logging synced files
